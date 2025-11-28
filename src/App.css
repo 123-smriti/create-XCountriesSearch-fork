@@ -2,6 +2,51 @@
   text-align: center;
 }
 
+.container {
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+}
+
+.searchBar {
+  width: 40%;
+  padding: 10px;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.countriesGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.countryCard {
+  width: 150px;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.countryCard img {
+  width: 100%;
+  height: 90px;
+  object-fit: contain;
+}
+
+.countryCard p {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.noResult {
+  font-size: 20px;
+  margin-top: 40px;
+  color: gray;
+}
+
 .App-logo {
   height: 40vmin;
   pointer-events: none;
